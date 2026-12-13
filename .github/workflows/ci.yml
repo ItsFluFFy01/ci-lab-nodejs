@@ -29,5 +29,6 @@ jobs:
           node --version
           echo "npm version :"
           npm --version
-          echo "Contenu du dossier :"
-          ls -la
+
+      - name: Exécuter les tests
+        run: npm test
