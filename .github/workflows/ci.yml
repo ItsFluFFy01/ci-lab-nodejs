@@ -18,9 +18,16 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '18'
+          cache: 'npm'
 
       - name: Installer les dépendances
         run: npm install
 
-      - name: Vérifier la version de Node
-        run: node --version
+      - name: Vérifier l'installation
+        run: |
+          echo "Node.js version :"
+          node --version
+          echo "npm version :"
+          npm --version
+          echo "Contenu du dossier :"
+          ls -la
